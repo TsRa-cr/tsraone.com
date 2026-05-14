@@ -1,0 +1,3 @@
+cd /home/linuxuser/ts-home
+git push origin main
+git push origin v2.0.0
